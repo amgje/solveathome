@@ -1,0 +1,44 @@
+:root{
+  --paper:#f5f1e8;
+  --ink:#171717;
+  --muted:#66645f;
+  --line:#cfc8bb;
+  --accent:#27485d;
+  --max:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.62}
+a{color:inherit}
+.container{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+.site-header{border-bottom:1px solid var(--line)}
+.nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:28px}
+.brand{text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-size:1.2rem}
+.nav-links{display:flex;gap:26px;flex-wrap:wrap}
+.nav-links a{text-decoration:none;color:#34322f;font-size:.94rem}
+.nav-links a:hover{color:var(--accent)}
+.hero{padding:100px 0 80px}
+.kicker,.section-label{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--accent);margin:0 0 22px}
+.kicker{font-size:1.15rem}
+.section-label{font-size:1.3rem;margin-bottom:28px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;letter-spacing:-.03em;max-width:900px;margin:0 0 28px}
+h2{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 20px}
+h3{font-size:1.4rem;line-height:1.2;margin:0 0 10px}
+.hero p{max-width:640px;margin:0;font-size:1.14rem;color:#4f4c47}
+.hero-links{margin-top:34px}
+.text-link{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.text-link:hover{opacity:.72}
+.section{padding:80px 0;border-top:1px solid var(--line)}
+.intro{color:var(--muted);max-width:640px;margin:0 0 44px}
+.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
+.column{border-top:1px solid var(--ink);padding-top:18px}
+.column p{color:var(--muted);margin:0}
+.contact-line{max-width:800px}
+.contact-line p{color:var(--muted);max-width:620px}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:#716e68;font-size:.9rem}
+@media(max-width:700px){
+  .container{width:min(var(--max),calc(100% - 30px))}
+  .hero{padding:70px 0 56px}
+  .section{padding:60px 0}
+}
