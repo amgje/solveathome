@@ -21,7 +21,8 @@ h1,h2,h3,.brand{font-family:"Baloo 2",Nunito,Arial,sans-serif;font-weight:800;li
 .site-header,.hero{background-color:var(--yellow);background-image:linear-gradient(rgba(31,27,58,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(31,27,58,.09) 2px,transparent 2px);background-size:44px 44px}
 .site-header{padding:18px 0 6px}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.9rem}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:Fraunces,"Playfair Display",Georgia,"Times New Roman",serif;font-weight:600;font-size:2.1rem;letter-spacing:-.015em;line-height:1}
+.brand em{font-style:italic;font-weight:400;letter-spacing:0}
 .brand-house{width:46px;height:42px}
 .nav-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .nav-links a{text-decoration:none;font-weight:700}
