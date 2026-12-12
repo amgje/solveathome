@@ -25,9 +25,11 @@ em{font-style:italic}
 .site-header,.hero{background:var(--butter-soft)}
 .site-header{padding:22px 0 0}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:2.05rem;letter-spacing:-.015em;line-height:1}
-.brand em{font-weight:400;color:var(--coral)}
-.brand-house{width:44px;height:40px}
+.brand{display:flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
+.wm{font-family:Fraunces,"Playfair Display",Georgia,serif;font-weight:700;font-variation-settings:'SOFT' 100,'opsz' 144;font-size:3.5rem;letter-spacing:-.02em;line-height:1;color:var(--ink)}
+.wm-o{position:relative;display:inline-block;isolation:isolate}
+.wm-pen{position:absolute;left:50%;top:52%;width:.82em;height:.18em;transform:translate(-50%,-50%) rotate(-42deg);z-index:-1}
+.wm-sub{font-family:"DM Sans",Arial,sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.34em;padding-left:.34em;color:var(--ink);margin-top:8px}
 .nav-links{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
 .nav-links a{text-decoration:none;font-size:.97rem;font-weight:500;color:var(--ink)}
 .nav-links a:hover{color:var(--coral)}
